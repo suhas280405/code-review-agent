@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# FastAPI / Uvicorn logs
+*.log
+
+# Local environment files
+.env
+*.env
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# Byte-compiled / cache
+*.DS_Store
+.cache/
+.pytest_cache/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Test output
+.coverage
+htmlcov/
+
+# SQLite databases (if generated)
+*.db
+*.sqlite3
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Project-specific
+graph_id.txt
