@@ -27,6 +27,8 @@ uvicorn app.main:app --reload
 2. Open the Swagger UI (minimal view):
 
 - http://127.0.0.1:8000/docs
+- <img width="1763" height="852" alt="image" src="https://github.com/user-attachments/assets/601aab3c-f46e-4cc1-bb2f-0d17ecf3b687" />
+
 
 3. Use the API via Swagger "Try it out" or curl. Example:
 
@@ -71,15 +73,4 @@ Sample input files are in `sample_inputs/`:
 - If Swagger shows unresolved `$ref` errors, restart the server and refresh `/docs`. The app prunes OpenAPI to show only key endpoints — the server must be restarted after edits.
 - To debug analyzer output, run `python scripts/run_demo.py <sample>` and inspect the printed `complexities`, `issues`, `suggestions`, and `quality_score`.
 
-## Next improvements (ideas)
-- Persist graphs/runs to SQLite (move `app/store.py` to implement persistence).
-- Add websocket streaming of logs during long runs.
-- Add unit tests for detection and scoring rules (pytest).
-- Provide a small web UI that consumes the `/graph/run` and `/graph/state` endpoints.
 
-If you want, I can:
-- add example response bodies to the OpenAPI so Swagger "Try it out" shows example responses,
-- add tests for scoring,
-- implement persistence in `app/store.py`.
-
-Pick the next task and I'll implement it.
